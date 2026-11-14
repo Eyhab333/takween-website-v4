@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>سياسة خصوصية مدار - ولي الأمر | شركة تكوين المعرفة للتعليم</title>
+    <meta
+      name="description"
+      content="سياسة خصوصية تطبيق مدار - ولي الأمر التابع لشركة تكوين المعرفة للتعليم، وتوضيح كيفية معالجة بيانات أولياء الأمور والطلاب وحمايتها."
+    />
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/favicon-16x16.png"
+    />
+    <link rel="manifest" href="assets/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+
+      body {
+        font-family: "Cairo", sans-serif;
+        background-color: #f8fafc;
+        overflow-x: hidden;
+      }
+
+      #mobile-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 75%;
+        height: 100%;
+        background: rgba(14, 76, 110, 0.96);
+        backdrop-filter: blur(10px);
+        transform: translateX(100%);
+        transition: transform 0.4s ease;
+        z-index: 50;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #mobile-menu.active {
+        transform: translateX(0);
+      }
+
+      #mobile-menu a {
+        color: white;
+        font-size: 1.2rem;
+        margin: 15px 0;
+        text-decoration: none;
+      }
+
+      #mobile-menu a:hover {
+        color: #a1e8af;
+      }
+
+      .no-scroll {
+        overflow: hidden;
+        height: 100vh;
+      }
+
+      .hamburger.open span:nth-child(1) {
+        transform: rotate(45deg) translateY(8px);
+      }
+
+      .hamburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .hamburger.open span:nth-child(3) {
+        transform: rotate(-45deg) translateY(-8px);
+      }
+
+      .header-shadow {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .policy-section {
+        scroll-margin-top: 30px;
+      }
+
+      .policy-section h3 {
+        color: #0e4c6e;
+        font-size: 1.4rem;
+        font-weight: 800;
+        margin-bottom: 16px;
+      }
+
+      .policy-section p,
+      .policy-section li {
+        line-height: 2.1;
+      }
+
+      .policy-section ul {
+        list-style: disc;
+        padding-right: 28px;
+        margin-top: 12px;
+      }
+
+      .policy-section li {
+        margin-bottom: 8px;
+      }
+    </style>
+  </head>
+
+  <body class="text-gray-800">
+    <!-- Top Info Bar -->
+    <div
+      id="topBar"
+      class="bg-[#0E4C6E] text-white text-sm md:text-base w-full"
+    >
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center px-4 py-2 gap-2"
+      >
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <span>
+            📞
+            <a href="tel:0503389699" class="hover:text-[#A1E8AF]">0503389699</a>
+          </span>
+          <span class="hidden md:inline">|</span>
+          <span>
+            ✉️
+            <a
+              href="mailto:info@takween-almaryfa.com"
+              class="hover:text-[#A1E8AF]"
+              >info@takween-almaryfa.com</a
+            >
+          </span>
+          <span class="hidden md:inline">|</span>
+          <span>📍 الزلفي – السعودية</span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a
+            href="https://x.com/TakweenAlmaryfa"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="حساب تكوين على X"
+            class="hover:opacity-80"
+          >
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/5968/5968958.png"
+              alt="X"
+              class="w-5 h-5"
+            />
+          </a>
+
+          <a
+            href="https://www.facebook.com/profile.php?id=61581563847710"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="حساب تكوين على فيسبوك"
+            class="hover:opacity-80"
+          >
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png"
+              alt="Facebook"
+              class="w-5 h-5"
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header
+      id="header"
+      class="bg-[#0E4C6E] text-white w-full transition-all duration-300"
+    >
+      <div
+        class="max-w-6xl mx-auto flex justify-between items-center px-5 py-3"
+      >
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="logo.PNG" alt="شعار تكوين المعرفة" class="h-10 w-auto" />
+          <h1 class="text-lg font-bold">شركة تكوين المعرفة للتعليم</h1>
+        </a>
+
+        <nav class="hidden md:flex gap-6">
+          <a href="index.html" class="hover:text-[#A1E8AF]">الرئيسية</a>
+          <a href="about.html" class="hover:text-[#A1E8AF]">من نحن</a>
+          <a href="services.html" class="hover:text-[#A1E8AF]">خدماتنا</a>
+          <a href="contact.html" class="hover:text-[#A1E8AF]">اتصل بنا</a>
+          <a href="privacy.html" class="hover:text-[#A1E8AF]">سياسة الخصوصية</a>
+          <a href="terms.html" class="hover:text-[#A1E8AF]">الشروط والأحكام</a>
+        </nav>
+
+        <button
+          id="menu-btn"
+          type="button"
+          class="hamburger md:hidden flex flex-col z-[60]"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span
+            class="h-1 w-7 bg-white mb-1 transition-all duration-300"
+          ></span>
+          <span
+            class="h-1 w-7 bg-white mb-1 transition-all duration-300"
+          ></span>
+          <span class="h-1 w-7 bg-white transition-all duration-300"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" aria-label="القائمة الرئيسية">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="services.html">خدماتنا</a>
+      <a href="contact.html">اتصل بنا</a>
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="terms.html">الشروط والأحكام</a>
+    </nav>
+
+    <!-- Hero -->
+    <section
+      class="pt-20 pb-16 text-center text-white bg-gradient-to-l from-[#0E4C6E] to-[#1A936F]"
+    >
+      <div class="max-w-4xl mx-auto px-5">
+        <div
+          class="inline-block bg-white/15 border border-white/20 rounded-full px-5 py-2 text-sm mb-6"
+        >
+          تطبيق مدار - ولي الأمر
+        </div>
+
+        <h2 class="text-3xl md:text-5xl font-extrabold mb-5">سياسة الخصوصية</h2>
+
+        <p class="text-blue-50 text-base md:text-lg leading-loose">
+          نحرص في شركة تكوين المعرفة للتعليم على حماية خصوصية أولياء الأمور
+          وبيانات أبنائهم أثناء استخدام تطبيق مدار.
+        </p>
+      </div>
+    </section>
+
+    <!-- Policy Content -->
+    <main class="max-w-5xl mx-auto py-14 px-5 md:px-6">
+      <!-- Introduction -->
+      <div
+        class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-9 mb-10"
+      >
+        <div class="flex flex-wrap items-center gap-3 mb-6">
+          <span
+            class="bg-[#E7F4ED] text-[#1A936F] rounded-full px-4 py-2 text-sm font-bold"
+          >
+            مدار - ولي الأمر
+          </span>
+          <span class="text-gray-500 text-sm">
+            الجهة المسؤولة: شركة تكوين المعرفة للتعليم
+          </span>
+        </div>
+
+        <p class="text-gray-700 leading-loose">
+          توضح هذه السياسة كيفية معالجة البيانات الشخصية في تطبيق
+          <strong>«مدار - ولي الأمر»</strong>، والأغراض المرتبطة بهذه المعالجة،
+          والجهات التي قد تتمكن من الوصول إلى المعلومات، وطرق التواصل بشأن حماية
+          البيانات والحقوق المتعلقة بها.
+        </p>
+      </div>
+
+      <div
+        class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-10 space-y-12 text-gray-700"
+      >
+        <!-- 1 -->
+        <section class="policy-section">
+          <h3>1. مقدمة ونطاق السياسة</h3>
+          <p>
+            تحترم شركة تكوين المعرفة للتعليم خصوصية أولياء الأمور والطلاب، وتولي
+            حماية بياناتهم الشخصية أهمية كبيرة.
+          </p>
+          <p class="mt-3">
+            تنطبق هذه السياسة على المعلومات التي يعالجها تطبيق «مدار - ولي
+            الأمر» لتقديم الخدمات التعليمية والإدارية المتعلقة بالطلاب المرتبطين
+            بحساب ولي الأمر.
+          </p>
+          <p class="mt-3">
+            التطبيق مخصص لأولياء الأمور والأوصياء المصرح لهم، ويتطلب حسابًا
+            معتمدًا من الجهة التعليمية.
+          </p>
+        </section>
+
+        <!-- 2 -->
+        <section class="policy-section">
+          <h3>2. البيانات التي يعالجها التطبيق</h3>
+          <p>
+            بحسب الخدمات المتاحة للمستخدم، قد يعالج التطبيق الفئات التالية من
+            البيانات:
+          </p>
+          <ul>
+            <li>
+              <strong>بيانات ولي الأمر:</strong>
+              الاسم، ومعلومات الحساب، والبريد الإلكتروني، وبيانات التواصل
+              والهوية اللازمة للتحقق من الحساب وربطه بالطلاب.
+            </li>
+            <li>
+              <strong>بيانات الطلاب:</strong>
+              الاسم، والمدرسة، والصف الدراسي، والارتباط بولي الأمر.
+            </li>
+            <li>
+              <strong>البيانات التعليمية:</strong>
+              الحضور والغياب، والقياسات، والنتائج التعليمية، والفاقد التعليمي،
+              والحصص الافتراضية.
+            </li>
+            <li>
+              <strong>الخدمات المدرسية:</strong>
+              النقل المدرسي، والأنشطة الطلابية، والتحفيز، والملاحظات المتعلقة
+              بالطالب.
+            </li>
+            <li>
+              <strong>بيانات التواصل:</strong>
+              الرسائل والمحادثات والإعلانات والطلبات المرتبطة بالمدرسة.
+            </li>
+            <li>
+              <strong>البيانات المالية:</strong>
+              الرسوم والمستحقات والمدفوعات والإيصالات التي تتيحها الجهة
+              التعليمية لولي الأمر.
+            </li>
+            <li>
+              <strong>البيانات التقنية:</strong>
+              معرّفات تثبيت التطبيق ورموز الإشعارات والمعلومات التقنية اللازمة
+              لتقديم الخدمات وتشخيص الأعطال.
+            </li>
+          </ul>
+        </section>
+
+        <!-- 3 -->
+        <section class="policy-section">
+          <h3>3. أغراض استخدام البيانات</h3>
+          <p>تُعالج البيانات للأغراض المرتبطة بتشغيل التطبيق، ومنها:</p>
+          <ul>
+            <li>التحقق من هوية ولي الأمر وتسجيل الدخول إلى حسابه.</li>
+            <li>التحقق من ارتباط ولي الأمر بالطلاب المصرح له بمتابعتهم.</li>
+            <li>عرض البيانات التعليمية والإدارية المتعلقة بالأبناء.</li>
+            <li>تمكين التواصل بين ولي الأمر والجهة التعليمية.</li>
+            <li>عرض المعلومات المرتبطة بالنقل المدرسي والأنشطة.</li>
+            <li>إرسال الإشعارات والتنبيهات المتعلقة بالخدمات التعليمية.</li>
+            <li>دعم التشغيل الفني وحماية الحسابات والخدمات.</li>
+          </ul>
+          <p class="mt-3">
+            وتخضع معالجة البيانات للمتطلبات النظامية والسياسات المعتمدة لدى
+            الجهة التعليمية.
+          </p>
+        </section>
+
+        <!-- 4 -->
+        <section class="policy-section">
+          <h3>4. صلاحيات الوصول إلى البيانات</h3>
+          <p>
+            يعتمد التطبيق على تسجيل الدخول والتحقق من ارتباط ولي الأمر بالطالب
+            قبل إتاحة بيانات الطالب المحمية.
+          </p>
+          <p class="mt-3">
+            وتُحدد البيانات والخدمات التي يستطيع المستخدم الاطلاع عليها وفق
+            الصلاحيات والسجلات المعتمدة لدى الجهة التعليمية.
+          </p>
+        </section>
+
+        <!-- 5 -->
+        <section class="policy-section">
+          <h3>5. مشاركة البيانات ومقدمو الخدمات</h3>
+          <p>
+            قد تُتاح البيانات للموظفين والمختصين المخوّلين في الجهة التعليمية
+            بالقدر اللازم لأداء مهامهم وتقديم الخدمات ذات العلاقة.
+          </p>
+          <p class="mt-3">
+            كما يعتمد التطبيق على خدمات تقنية، من بينها خدمات Google وFirebase،
+            لتشغيل المصادقة والوظائف السحابية وإدارة البيانات والإشعارات.
+          </p>
+          <p class="mt-3">
+            وتخضع مشاركة البيانات ومعالجتها لدى مقدمي الخدمات للترتيبات
+            التعاقدية والمتطلبات النظامية المنطبقة، بما في ذلك الأحكام المتعلقة
+            بنقل البيانات خارج المملكة متى انطبقت.
+          </p>
+        </section>
+
+        <!-- 6 -->
+        <section class="policy-section">
+          <h3>6. الإشعارات</h3>
+          <p>
+            قد يطلب التطبيق السماح بإرسال الإشعارات المتعلقة بالحضور والنقل
+            المدرسي والرسائل والخدمات التعليمية الأخرى.
+          </p>
+          <p class="mt-3">
+            ويستخدم التطبيق رموز تسجيل الجهاز لتمكين إرسال الإشعارات إلى الأجهزة
+            المرتبطة بالحساب.
+          </p>
+          <p class="mt-3">
+            يمكن للمستخدم التحكم في إذن الإشعارات من إعدادات جهازه. وقد يؤدي
+            تعطيل الإذن إلى عدم تلقي بعض التنبيهات.
+          </p>
+        </section>
+
+        <!-- 7 -->
+        <section class="policy-section">
+          <h3>7. حماية البيانات</h3>
+          <p>
+            تستخدم المنصة آليات للتحقق من هوية المستخدم والتحكم في الوصول إلى
+            البيانات وفق الصلاحيات المعتمدة.
+          </p>
+          <p class="mt-3">
+            وتعمل الجهة على تطبيق إجراءات تنظيمية وتقنية لحماية المعلومات من
+            الوصول أو الاستخدام غير المصرح به، وفق السياسات والضوابط المعتمدة
+            لديها.
+          </p>
+          <p class="mt-3">
+            ومع ذلك، لا يمكن ضمان الحماية المطلقة لأي نظام إلكتروني.
+          </p>
+        </section>
+
+        <!-- 8 -->
+        <section class="policy-section">
+          <h3>8. الاحتفاظ بالبيانات</h3>
+          <p>
+            يُحدد الاحتفاظ بالبيانات وفق الغرض من معالجتها، وطبيعة السجلات
+            التعليمية والإدارية والمالية، وسياسات الجهة والالتزامات النظامية
+            المنطبقة.
+          </p>
+          <p class="mt-3">
+            وقد يلزم الاحتفاظ ببعض السجلات لفترات تتجاوز مدة استخدام التطبيق
+            عندما تقتضي ذلك متطلبات نظامية أو تنظيمية أو حقوق قائمة.
+          </p>
+          <p class="mt-3">
+            وتخضع مراجعة مدد الاحتفاظ وإتلاف البيانات أو حذفها للسياسات المعتمدة
+            لدى الجهة.
+          </p>
+        </section>
+
+        <!-- 9 -->
+        <section class="policy-section">
+          <h3>9. حقوق أصحاب البيانات</h3>
+          <p>
+            يمكن لولي الأمر التواصل مع الجهة المسؤولة للاستفسار عن معالجة
+            بياناته الشخصية، أو تقديم طلب يتعلق بالوصول إلى البيانات أو تصحيحها
+            أو حذفها، بحسب الحقوق المقررة نظامًا.
+          </p>
+          <p class="mt-3">
+            وتُراجع الطلبات وفق الأنظمة والالتزامات المنطبقة، وقد يتطلب التعامل
+            مع بعضها التحقق من هوية مقدم الطلب وصلاحيته في الوصول إلى المعلومات.
+          </p>
+          <p class="mt-3">
+            وقد تخضع بعض بيانات الطلاب والسجلات التعليمية والمالية لمتطلبات
+            احتفاظ نظامية لا تسمح بحذفها فورًا.
+          </p>
+        </section>
+
+        <!-- 10 -->
+        <section class="policy-section">
+          <h3>10. خصوصية بيانات الطلاب</h3>
+          <p>
+            يُستخدم تطبيق «مدار - ولي الأمر» لتمكين أولياء الأمور المصرح لهم من
+            متابعة المعلومات المرتبطة بأبنائهم.
+          </p>
+          <p class="mt-3">
+            التطبيق غير مخصص للاستخدام المباشر من الأطفال، ولا يتيح الاطلاع على
+            بيانات الطلاب إلا وفق العلاقة والصلاحيات المعتمدة في النظام.
+          </p>
+        </section>
+
+        <!-- 11 -->
+        <section class="policy-section">
+          <h3>11. التعديلات على سياسة الخصوصية</h3>
+          <p>
+            قد تُحدّث شركة تكوين المعرفة للتعليم هذه السياسة عند حدوث تغييرات في
+            خدمات التطبيق أو ممارسات معالجة البيانات أو المتطلبات النظامية ذات
+            العلاقة.
+          </p>
+          <p class="mt-3">
+            وتُنشر النسخة المحدثة على هذه الصفحة، مع بيان تاريخ آخر تحديث.
+          </p>
+        </section>
+
+        <!-- 12 -->
+        <section class="policy-section">
+          <h3>12. التواصل والاستفسارات</h3>
+          <p>
+            للاستفسار عن سياسة الخصوصية، أو تقديم طلب يتعلق بالبيانات الشخصية،
+            يمكن التواصل عبر:
+          </p>
+
+          <div class="mt-6 bg-[#F0F8F5] border border-[#D2EBDD] rounded-xl p-6">
+            <p class="font-bold text-[#0E4C6E] mb-3">
+              شركة تكوين المعرفة للتعليم
+            </p>
+
+            <p>
+              <strong>البريد الإلكتروني:</strong>
+              <a
+                href="mailto:e.ahmad@qz.org.sa"
+                class="text-[#1A936F] font-semibold hover:underline break-all"
+              >
+                e.ahmad@qz.org.sa
+              </a>
+            </p>
+
+            <p class="mt-2">
+              <strong>الموقع:</strong>
+              <a
+                href="https://takween-almaryfa.com/"
+                class="text-[#1A936F] hover:underline"
+              >
+                takween-almaryfa.com
+              </a>
+            </p>
+
+            <p class="mt-2">
+              <strong>المقر:</strong>
+              الزلفي – المملكة العربية السعودية
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Bottom Note -->
+      <div class="mt-10 text-center">
+        <a
+          href="index.html"
+          class="inline-block bg-[#0E4C6E] hover:bg-[#1A936F] text-white px-8 py-3 rounded-xl font-bold transition-colors"
+        >
+          العودة إلى الرئيسية
+        </a>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#0E4C6E] text-white py-8">
+      <div class="max-w-6xl mx-auto px-5 text-center space-y-3">
+        <p class="font-bold">شركة تكوين المعرفة للتعليم</p>
+
+        <p class="text-sm text-blue-100">سياسة خصوصية تطبيق مدار - ولي الأمر</p>
+
+        <div class="flex flex-wrap justify-center gap-5 text-sm">
+          <a href="index.html" class="hover:text-[#A1E8AF]">الرئيسية</a>
+          <a href="privacy.html" class="hover:text-[#A1E8AF]">خصوصية الموقع</a>
+          <a href="terms.html" class="hover:text-[#A1E8AF]">الشروط والأحكام</a>
+          <a href="contact.html" class="hover:text-[#A1E8AF]">اتصل بنا</a>
+        </div>
+
+        <p class="text-xs text-blue-200 pt-3">
+          &copy; 2026 شركة تكوين المعرفة للتعليم. جميع الحقوق محفوظة.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const header = document.getElementById("header");
+
+      menuBtn.addEventListener("click", () => {
+        const isOpen = mobileMenu.classList.toggle("active");
+        menuBtn.classList.toggle("open", isOpen);
+        menuBtn.setAttribute("aria-expanded", String(isOpen));
+        document.body.classList.toggle("no-scroll", isOpen);
+      });
+
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuBtn.classList.remove("open");
+          mobileMenu.classList.remove("active");
+          menuBtn.setAttribute("aria-expanded", "false");
+          document.body.classList.remove("no-scroll");
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        header.classList.toggle("header-shadow", window.scrollY > 10);
+      });
+    </script>
+  </body>
+</html>
